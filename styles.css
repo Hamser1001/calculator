@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    background: rgba(218, 240, 255, 1);
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: auto;
+    width: 275px;
+    height: 512px;
+    box-sizing: border-box;
+    border-radius: 39px;
+    background: linear-gradient(223.38deg, rgba(23, 24, 26, 1), rgba(23, 24, 26, 1) 100%);
+}
+
+#number-screen,
+#button-container {
+    padding: 15px;
+    margin: auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#number-screen {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    flex-direction: column;
+    /* background: red; */
+    height: 35%;
+}
+
+#button-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    /* background: blue; */
+    height: 65%;
+}
+
+#zero-button {
+    grid-area: 5 / 1 / 6 / 3;
+}
+
+#add-button {
+    grid-area: 4 / 4 / 6 / 5;
+}
+
+#operation-field,
+#results {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    font-family: "Inter", sans-serif;
+    padding: 0;
+    margin: 5px;
+}
+
+#results {
+    font-size: 40px;
+    color: white;
+}
+
+#operation-field {
+    font-size: 20px;
+    color: rgb(199, 199, 199);
+}
+
+button {
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    outline: none;
+    border: 0;
+    border-radius: 16px;
+    margin: 5px;
+}
+
+.number-button {
+    color: rgba(41, 168, 255, 1);
+    background: rgba(48, 49, 54, 1);
+}
+
+.operator {
+    color: rgba(36, 165, 255, 1);
+    background: rgba(0, 93, 178, 1);
+}
+
+.action {
+    color: rgba(165, 165, 165, 1);
+    background: rgba(97, 97, 97, 1);
+}
+
+
+.number-button:hover {
+    color: rgb(26, 110, 167);
+    background: rgb(169, 172, 187);
+}
+
+.operator:hover {
+    color: rgb(33, 107, 160);
+    background: rgb(80, 160, 235);
+}
+
+.action:hover {
+    color: rgb(70, 70, 70);
+    background: rgb(199, 199, 199);
+}
